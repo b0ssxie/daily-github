@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-02",
+  "projects": [
+    {
+      "name": "QuixiAI/nvdriver",
+      "description": "",
+      "description_cn": "",
+      "language": "Rust",
+      "stars": 5473,
+      "url": "https://github.com/QuixiAI/nvdriver"
+    },
+    {
+      "name": "nexu-io/opengame",
+      "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+      "description_cn": "",
+      "language": "TypeScript",
+      "stars": 4900,
+      "url": "https://github.com/nexu-io/opengame"
+    },
+    {
+      "name": "alesha-pro/llm.asm",
+      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+      "description_cn": "",
+      "language": "Assembly",
+      "stars": 4862,
+      "url": "https://github.com/alesha-pro/llm.asm"
+    },
+    {
+      "name": "Reukix/Reloc",
+      "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+      "description_cn": "",
+      "language": "Swift",
+      "stars": 4617,
+      "url": "https://github.com/Reukix/Reloc"
+    },
+    {
+      "name": "gary23w/f-ck_data_brokers",
+      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "description_cn": "",
+      "language": "Python",
+      "stars": 4020,
+      "url": "https://github.com/gary23w/f-ck_data_brokers"
+    },
+    {
+      "name": "readmet3xt-lab/foxhound",
+      "description": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files.",
+      "description_cn": "",
+      "language": "Rust",
+      "stars": 3224,
+      "url": "https://github.com/readmet3xt-lab/foxhound"
+    },
+    {
+      "name": "baidu/Unlimited-SVG",
+      "description": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
+      "description_cn": "",
+      "language": "Python",
+      "stars": 1977,
+      "url": "https://github.com/baidu/Unlimited-SVG"
+    },
+    {
+      "name": "sol1560/Captae",
+      "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+      "description_cn": "",
+      "language": "Rust",
+      "stars": 1767,
+      "url": "https://github.com/sol1560/Captae"
+    },
+    {
+      "name": "Nwflower/Reims-Go",
+      "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+      "description_cn": "",
+      "language": "Go",
+      "stars": 1751,
+      "url": "https://github.com/Nwflower/Reims-Go"
+    },
+    {
+      "name": "beautifulrem/tdl-next",
+      "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
+      "description_cn": "",
+      "language": "Rust",
+      "stars": 1738,
+      "url": "https://github.com/beautifulrem/tdl-next"
+    }
+  ]
+}
