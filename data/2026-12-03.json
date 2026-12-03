@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-03",
+  "projects": [
+    {
+      "name": "QuixiAI/nvdriver",
+      "description": "",
+      "description_cn": "",
+      "language": "Rust",
+      "stars": 6308,
+      "url": "https://github.com/QuixiAI/nvdriver"
+    },
+    {
+      "name": "wrong-nebula/forma",
+      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "description_cn": "",
+      "language": "Rust",
+      "stars": 4983,
+      "url": "https://github.com/wrong-nebula/forma"
+    },
+    {
+      "name": "gary23w/f-ck_data_brokers",
+      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "description_cn": "",
+      "language": "Python",
+      "stars": 4366,
+      "url": "https://github.com/gary23w/f-ck_data_brokers"
+    },
+    {
+      "name": "readmet3xt-lab/foxhound",
+      "description": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files.",
+      "description_cn": "",
+      "language": "Rust",
+      "stars": 3408,
+      "url": "https://github.com/readmet3xt-lab/foxhound"
+    },
+    {
+      "name": "mxhm11cr/WSM",
+      "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "description_cn": "",
+      "language": "C++",
+      "stars": 2170,
+      "url": "https://github.com/mxhm11cr/WSM"
+    },
+    {
+      "name": "Nwflower/Reims-Go",
+      "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+      "description_cn": "",
+      "language": "Go",
+      "stars": 2018,
+      "url": "https://github.com/Nwflower/Reims-Go"
+    },
+    {
+      "name": "beautifulrem/tdl-next",
+      "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
+      "description_cn": "",
+      "language": "Rust",
+      "stars": 1856,
+      "url": "https://github.com/beautifulrem/tdl-next"
+    },
+    {
+      "name": "lobomfz/VIctory-xmem",
+      "description": "",
+      "description_cn": "",
+      "language": "Rust",
+      "stars": 1854,
+      "url": "https://github.com/lobomfz/VIctory-xmem"
+    },
+    {
+      "name": "sol1560/Captae",
+      "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+      "description_cn": "",
+      "language": "Rust",
+      "stars": 1828,
+      "url": "https://github.com/sol1560/Captae"
+    },
+    {
+      "name": "Wangdev0/ebti",
+      "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+      "description_cn": "",
+      "language": "TypeScript",
+      "stars": 1160,
+      "url": "https://github.com/Wangdev0/ebti"
+    }
+  ]
+}
