@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-04",
+  "projects": [
+    {
+      "name": "wrong-nebula/forma",
+      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "description_cn": "",
+      "language": "Rust",
+      "stars": 6748,
+      "url": "https://github.com/wrong-nebula/forma"
+    },
+    {
+      "name": "nvdriver/nvdriver",
+      "description": "",
+      "description_cn": "",
+      "language": "Rust",
+      "stars": 6514,
+      "url": "https://github.com/nvdriver/nvdriver"
+    },
+    {
+      "name": "mxhm11cr/WSM",
+      "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "description_cn": "",
+      "language": "C++",
+      "stars": 2828,
+      "url": "https://github.com/mxhm11cr/WSM"
+    },
+    {
+      "name": "Nwflower/Reims-Go",
+      "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+      "description_cn": "",
+      "language": "Go",
+      "stars": 2201,
+      "url": "https://github.com/Nwflower/Reims-Go"
+    },
+    {
+      "name": "lobomfz/VIctory-xmem",
+      "description": "",
+      "description_cn": "",
+      "language": "Rust",
+      "stars": 1988,
+      "url": "https://github.com/lobomfz/VIctory-xmem"
+    },
+    {
+      "name": "paipiange/uncensored-nsfw-ai-zh",
+      "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+      "description_cn": "",
+      "language": "HTML",
+      "stars": 1182,
+      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh"
+    },
+    {
+      "name": "gokayfem/glsl-studies",
+      "description": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
+      "description_cn": "",
+      "language": "GLSL",
+      "stars": 1172,
+      "url": "https://github.com/gokayfem/glsl-studies"
+    },
+    {
+      "name": "ZiZc3/VI-Patch",
+      "description": "VI patches for PS5",
+      "description_cn": "",
+      "language": "C",
+      "stars": 1164,
+      "url": "https://github.com/ZiZc3/VI-Patch"
+    },
+    {
+      "name": "Wangdev0/ebti",
+      "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+      "description_cn": "",
+      "language": "TypeScript",
+      "stars": 1159,
+      "url": "https://github.com/Wangdev0/ebti"
+    },
+    {
+      "name": "eikkapine/jaxe",
+      "description": "jaxe: Xbox Series compatibility layer, tuned for stable frame pacing. GPL-3.0.",
+      "description_cn": "",
+      "language": "Rust",
+      "stars": 1119,
+      "url": "https://github.com/eikkapine/jaxe"
+    }
+  ]
+}
