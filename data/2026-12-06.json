@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-06",
+  "projects": [
+    {
+      "name": "wrong-nebula/forma",
+      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "description_cn": "",
+      "language": "Rust",
+      "stars": 10168,
+      "url": "https://github.com/wrong-nebula/forma"
+    },
+    {
+      "name": "mxhm11cr/WSM",
+      "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "description_cn": "",
+      "language": "C++",
+      "stars": 3859,
+      "url": "https://github.com/mxhm11cr/WSM"
+    },
+    {
+      "name": "gamingwithhomie/larp",
+      "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+      "description_cn": "",
+      "language": "HLSL",
+      "stars": 2935,
+      "url": "https://github.com/gamingwithhomie/larp"
+    },
+    {
+      "name": "openai/mcpfs",
+      "description": "MCP Filesystem Tools",
+      "description_cn": "",
+      "language": "Rust",
+      "stars": 1916,
+      "url": "https://github.com/openai/mcpfs"
+    },
+    {
+      "name": "luka0x12/Lyra",
+      "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+      "description_cn": "",
+      "language": "Python",
+      "stars": 1654,
+      "url": "https://github.com/luka0x12/Lyra"
+    },
+    {
+      "name": "paipiange/uncensored-nsfw-ai-zh",
+      "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+      "description_cn": "",
+      "language": "HTML",
+      "stars": 1268,
+      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh"
+    },
+    {
+      "name": "rinbayconra1977/mit-institute-free-ai-api",
+      "description": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
+      "description_cn": "",
+      "language": "",
+      "stars": 1200,
+      "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api"
+    },
+    {
+      "name": "Futureppo/fuck_baidunetdisk",
+      "description": "去你妈的限速，百度网盘不限速下载！",
+      "description_cn": "",
+      "language": "Go",
+      "stars": 1192,
+      "url": "https://github.com/Futureppo/fuck_baidunetdisk"
+    },
+    {
+      "name": "okimesem1983/blender-ai-mcp-addon",
+      "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
+      "description_cn": "",
+      "language": "",
+      "stars": 1183,
+      "url": "https://github.com/okimesem1983/blender-ai-mcp-addon"
+    },
+    {
+      "name": "EchoStretch/kstuff-ng",
+      "description": "",
+      "description_cn": "",
+      "language": "C",
+      "stars": 1181,
+      "url": "https://github.com/EchoStretch/kstuff-ng"
+    }
+  ]
+}
