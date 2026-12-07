@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-07",
+  "projects": [
+    {
+      "name": "wrong-nebula/forma",
+      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "description_cn": "",
+      "language": "Rust",
+      "stars": 11660,
+      "url": "https://github.com/wrong-nebula/forma"
+    },
+    {
+      "name": "larpcity/larp",
+      "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+      "description_cn": "",
+      "language": "HLSL",
+      "stars": 6692,
+      "url": "https://github.com/larpcity/larp"
+    },
+    {
+      "name": "mxhm11cr/WSM",
+      "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "description_cn": "",
+      "language": "C++",
+      "stars": 4603,
+      "url": "https://github.com/mxhm11cr/WSM"
+    },
+    {
+      "name": "openai/mcpfs",
+      "description": "MCP Filesystem Tools",
+      "description_cn": "",
+      "language": "Rust",
+      "stars": 2670,
+      "url": "https://github.com/openai/mcpfs"
+    },
+    {
+      "name": "ibelick/skills",
+      "description": "Making things with agents.",
+      "description_cn": "",
+      "language": "Markdown",
+      "stars": 2011,
+      "url": "https://github.com/ibelick/skills"
+    },
+    {
+      "name": "luka0x12/Lyra",
+      "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+      "description_cn": "",
+      "language": "Python",
+      "stars": 1743,
+      "url": "https://github.com/luka0x12/Lyra"
+    },
+    {
+      "name": "okimesem1983/blender-ai-mcp-addon",
+      "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
+      "description_cn": "",
+      "language": "",
+      "stars": 1580,
+      "url": "https://github.com/okimesem1983/blender-ai-mcp-addon"
+    },
+    {
+      "name": "Futureppo/fuck_baidunetdisk",
+      "description": "去你妈的限速，百度网盘不限速下载！",
+      "description_cn": "",
+      "language": "Go",
+      "stars": 1320,
+      "url": "https://github.com/Futureppo/fuck_baidunetdisk"
+    },
+    {
+      "name": "paipiange/uncensored-nsfw-ai-zh",
+      "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+      "description_cn": "",
+      "language": "HTML",
+      "stars": 1298,
+      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh"
+    },
+    {
+      "name": "seeARMS/keystone",
+      "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
+      "description_cn": "",
+      "language": "Python",
+      "stars": 1225,
+      "url": "https://github.com/seeARMS/keystone"
+    }
+  ]
+}
