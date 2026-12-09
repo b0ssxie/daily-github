@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-09",
+  "projects": [
+    {
+      "name": "wrong-nebula/sculta",
+      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "description_cn": "",
+      "language": "Rust",
+      "stars": 14550,
+      "url": "https://github.com/wrong-nebula/sculta"
+    },
+    {
+      "name": "larpcity/larp",
+      "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+      "description_cn": "",
+      "language": "HLSL",
+      "stars": 12965,
+      "url": "https://github.com/larpcity/larp"
+    },
+    {
+      "name": "mxhm11cr/WSM",
+      "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "description_cn": "",
+      "language": "C++",
+      "stars": 6177,
+      "url": "https://github.com/mxhm11cr/WSM"
+    },
+    {
+      "name": "HKUDS/Game-Anything",
+      "description": "Game-Anything: Play Games. Learn Anything",
+      "description_cn": "",
+      "language": "JavaScript",
+      "stars": 3833,
+      "url": "https://github.com/HKUDS/Game-Anything"
+    },
+    {
+      "name": "MiniMax-AI/MFlashKV",
+      "description": "",
+      "description_cn": "",
+      "language": "C++",
+      "stars": 2510,
+      "url": "https://github.com/MiniMax-AI/MFlashKV"
+    },
+    {
+      "name": "xikhar/pixelcore",
+      "description": "An Agent Skill for making pixel art games and animations",
+      "description_cn": "",
+      "language": "JavaScript",
+      "stars": 2118,
+      "url": "https://github.com/xikhar/pixelcore"
+    },
+    {
+      "name": "RitOnchain/awesome-claude-trading",
+      "description": "Curated list of awesome Claude trading resources.",
+      "description_cn": "",
+      "language": "Python",
+      "stars": 2102,
+      "url": "https://github.com/RitOnchain/awesome-claude-trading"
+    },
+    {
+      "name": "luka0x12/Lyra",
+      "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+      "description_cn": "",
+      "language": "Python",
+      "stars": 1900,
+      "url": "https://github.com/luka0x12/Lyra"
+    },
+    {
+      "name": "sai2fast/zword",
+      "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+      "description_cn": "",
+      "language": "Rust",
+      "stars": 1591,
+      "url": "https://github.com/sai2fast/zword"
+    },
+    {
+      "name": "google-deepmind/formal-papers",
+      "description": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
+      "description_cn": "",
+      "language": "Lean",
+      "stars": 1428,
+      "url": "https://github.com/google-deepmind/formal-papers"
+    }
+  ]
+}
