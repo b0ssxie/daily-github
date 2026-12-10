@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-10",
+  "projects": [
+    {
+      "name": "larpcity/larp",
+      "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+      "description_cn": "",
+      "language": "HLSL",
+      "stars": 15160,
+      "url": "https://github.com/larpcity/larp"
+    },
+    {
+      "name": "HKUDS/Game-Anything",
+      "description": "Game-Anything: Play Games. Learn Anything",
+      "description_cn": "",
+      "language": "JavaScript",
+      "stars": 5591,
+      "url": "https://github.com/HKUDS/Game-Anything"
+    },
+    {
+      "name": "RitOnchain/awesome-claude-trading",
+      "description": "Curated list of awesome Claude trading resources.",
+      "description_cn": "",
+      "language": "Python",
+      "stars": 4108,
+      "url": "https://github.com/RitOnchain/awesome-claude-trading"
+    },
+    {
+      "name": "tiann/iDroid",
+      "description": "Open an app. You're in iOS.",
+      "description_cn": "",
+      "language": "C++",
+      "stars": 3584,
+      "url": "https://github.com/tiann/iDroid"
+    },
+    {
+      "name": "MiniMax-AI/MFlashKV",
+      "description": "",
+      "description_cn": "",
+      "language": "C++",
+      "stars": 2796,
+      "url": "https://github.com/MiniMax-AI/MFlashKV"
+    },
+    {
+      "name": "Covex-Code/covex-neuron",
+      "description": "",
+      "description_cn": "",
+      "language": "Python",
+      "stars": 2643,
+      "url": "https://github.com/Covex-Code/covex-neuron"
+    },
+    {
+      "name": "xikhar/pixelcore",
+      "description": "An Agent Skill for making pixel art games and animations",
+      "description_cn": "",
+      "language": "JavaScript",
+      "stars": 2350,
+      "url": "https://github.com/xikhar/pixelcore"
+    },
+    {
+      "name": "sai2fast/zword",
+      "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+      "description_cn": "",
+      "language": "Rust",
+      "stars": 2005,
+      "url": "https://github.com/sai2fast/zword"
+    },
+    {
+      "name": "51bodila/quant-trading-math",
+      "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+      "description_cn": "",
+      "language": "Python",
+      "stars": 2004,
+      "url": "https://github.com/51bodila/quant-trading-math"
+    },
+    {
+      "name": "QwinkleTee/fastsh",
+      "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+      "description_cn": "",
+      "language": "Rust",
+      "stars": 1790,
+      "url": "https://github.com/QwinkleTee/fastsh"
+    }
+  ]
+}
