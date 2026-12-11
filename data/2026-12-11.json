@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-11",
+  "projects": [
+    {
+      "name": "larpcity/larp",
+      "description": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
+      "description_cn": "",
+      "language": "HLSL",
+      "stars": 15910,
+      "url": "https://github.com/larpcity/larp"
+    },
+    {
+      "name": "tiann/iDroid",
+      "description": "Open an app. You're in iOS.",
+      "description_cn": "",
+      "language": "C++",
+      "stars": 6945,
+      "url": "https://github.com/tiann/iDroid"
+    },
+    {
+      "name": "HKUDS/Game-Anything",
+      "description": "Game-Anything: Play Games. Learn Anything",
+      "description_cn": "",
+      "language": "JavaScript",
+      "stars": 6099,
+      "url": "https://github.com/HKUDS/Game-Anything"
+    },
+    {
+      "name": "RitOnchain/awesome-claude-trading",
+      "description": "Curated list of awesome Claude trading resources.",
+      "description_cn": "",
+      "language": "Python",
+      "stars": 4297,
+      "url": "https://github.com/RitOnchain/awesome-claude-trading"
+    },
+    {
+      "name": "51bodila/all-uncensored-ai",
+      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "description_cn": "",
+      "language": "Python",
+      "stars": 3531,
+      "url": "https://github.com/51bodila/all-uncensored-ai"
+    },
+    {
+      "name": "51bodila/quant-trading-math",
+      "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+      "description_cn": "",
+      "language": "Python",
+      "stars": 3200,
+      "url": "https://github.com/51bodila/quant-trading-math"
+    },
+    {
+      "name": "Covex-Code/covex-neuron",
+      "description": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
+      "description_cn": "",
+      "language": "Python",
+      "stars": 3177,
+      "url": "https://github.com/Covex-Code/covex-neuron"
+    },
+    {
+      "name": "MiniMax-AI/MFlashKV",
+      "description": "",
+      "description_cn": "",
+      "language": "C++",
+      "stars": 2963,
+      "url": "https://github.com/MiniMax-AI/MFlashKV"
+    },
+    {
+      "name": "skuza-oss/vodka",
+      "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+      "description_cn": "",
+      "language": "HLSL",
+      "stars": 2550,
+      "url": "https://github.com/skuza-oss/vodka"
+    },
+    {
+      "name": "xikhar/pixelcore",
+      "description": "An Agent Skill for making pixel art games and animations",
+      "description_cn": "",
+      "language": "JavaScript",
+      "stars": 2516,
+      "url": "https://github.com/xikhar/pixelcore"
+    }
+  ]
+}
