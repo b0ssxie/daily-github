@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-14",
+  "projects": [
+    {
+      "name": "tiann/iDroid",
+      "description": "Open an app. You're in iOS.",
+      "description_cn": "",
+      "language": "C++",
+      "stars": 12433,
+      "url": "https://github.com/tiann/iDroid"
+    },
+    {
+      "name": "51bodila/all-uncensored-ai",
+      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "description_cn": "",
+      "language": "Python",
+      "stars": 6518,
+      "url": "https://github.com/51bodila/all-uncensored-ai"
+    },
+    {
+      "name": "RitOnchain/awesome-claude-trading",
+      "description": "Curated list of awesome Claude trading resources.",
+      "description_cn": "",
+      "language": "Python",
+      "stars": 4548,
+      "url": "https://github.com/RitOnchain/awesome-claude-trading"
+    },
+    {
+      "name": "51bodila/quant-trading-math",
+      "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+      "description_cn": "",
+      "language": "Python",
+      "stars": 3858,
+      "url": "https://github.com/51bodila/quant-trading-math"
+    },
+    {
+      "name": "anshpay/simbox",
+      "description": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
+      "description_cn": "",
+      "language": "Python",
+      "stars": 3269,
+      "url": "https://github.com/anshpay/simbox"
+    },
+    {
+      "name": "Misakago/langcore-live2d-studio",
+      "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
+      "description_cn": "",
+      "language": "TypeScript",
+      "stars": 3203,
+      "url": "https://github.com/Misakago/langcore-live2d-studio"
+    },
+    {
+      "name": "QwenLM/Qwen-SVG",
+      "description": "",
+      "description_cn": "",
+      "language": "",
+      "stars": 3188,
+      "url": "https://github.com/QwenLM/Qwen-SVG"
+    },
+    {
+      "name": "sai2fast/zword",
+      "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+      "description_cn": "",
+      "language": "Rust",
+      "stars": 2906,
+      "url": "https://github.com/sai2fast/zword"
+    },
+    {
+      "name": "RitOnchain/awesome-free-ai-apis",
+      "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+      "description_cn": "",
+      "language": "Python",
+      "stars": 2797,
+      "url": "https://github.com/RitOnchain/awesome-free-ai-apis"
+    },
+    {
+      "name": "ACE-Music/ACE-Music-V1-Flash",
+      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "description_cn": "",
+      "language": "Python",
+      "stars": 2245,
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
+    }
+  ]
+}
