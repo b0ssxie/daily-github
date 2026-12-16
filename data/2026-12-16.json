@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-16",
+  "projects": [
+    {
+      "name": "tiann/iDroid",
+      "description": "Open an app. You're in iOS.",
+      "description_cn": "",
+      "language": "C++",
+      "stars": 14383,
+      "url": "https://github.com/tiann/iDroid"
+    },
+    {
+      "name": "walidboulanouar/freefall",
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "description_cn": "",
+      "language": "Python",
+      "stars": 12665,
+      "url": "https://github.com/walidboulanouar/freefall"
+    },
+    {
+      "name": "51bodila/all-uncensored-ai",
+      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "description_cn": "",
+      "language": "Python",
+      "stars": 7072,
+      "url": "https://github.com/51bodila/all-uncensored-ai"
+    },
+    {
+      "name": "51bodila/quant-trading-math",
+      "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+      "description_cn": "",
+      "language": "Python",
+      "stars": 4017,
+      "url": "https://github.com/51bodila/quant-trading-math"
+    },
+    {
+      "name": "Misakago/langcore-live2d-studio",
+      "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
+      "description_cn": "",
+      "language": "TypeScript",
+      "stars": 3494,
+      "url": "https://github.com/Misakago/langcore-live2d-studio"
+    },
+    {
+      "name": "RitOnchain/awesome-free-ai-apis",
+      "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+      "description_cn": "",
+      "language": "Python",
+      "stars": 3018,
+      "url": "https://github.com/RitOnchain/awesome-free-ai-apis"
+    },
+    {
+      "name": "ACE-Music/ACE-Music-V1-Flash",
+      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "description_cn": "",
+      "language": "Python",
+      "stars": 2831,
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
+    },
+    {
+      "name": "anomalyco/blood",
+      "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+      "description_cn": "",
+      "language": "",
+      "stars": 2160,
+      "url": "https://github.com/anomalyco/blood"
+    },
+    {
+      "name": "petergpt/cpp-3d-styles",
+      "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
+      "description_cn": "",
+      "language": "C++",
+      "stars": 2039,
+      "url": "https://github.com/petergpt/cpp-3d-styles"
+    },
+    {
+      "name": "anomalyco/tear",
+      "description": "Deterministic simulation and model-based testing. Verify your code.",
+      "description_cn": "",
+      "language": "TypeScript",
+      "stars": 1926,
+      "url": "https://github.com/anomalyco/tear"
+    }
+  ]
+}
