@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-17",
+  "projects": [
+    {
+      "name": "walidboulanouar/freefall",
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "description_cn": "",
+      "language": "Python",
+      "stars": 20108,
+      "url": "https://github.com/walidboulanouar/freefall"
+    },
+    {
+      "name": "51bodila/all-uncensored-ai",
+      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "description_cn": "",
+      "language": "Python",
+      "stars": 7183,
+      "url": "https://github.com/51bodila/all-uncensored-ai"
+    },
+    {
+      "name": "saadkamal/opensky",
+      "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+      "description_cn": "",
+      "language": "JavaScript",
+      "stars": 3349,
+      "url": "https://github.com/saadkamal/opensky"
+    },
+    {
+      "name": "ACE-Music/ACE-Music-V1-Flash",
+      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "description_cn": "",
+      "language": "Python",
+      "stars": 3278,
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
+    },
+    {
+      "name": "RitOnchain/awesome-free-ai-apis",
+      "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+      "description_cn": "",
+      "language": "Python",
+      "stars": 3050,
+      "url": "https://github.com/RitOnchain/awesome-free-ai-apis"
+    },
+    {
+      "name": "anomalyco/blood",
+      "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+      "description_cn": "",
+      "language": "",
+      "stars": 2280,
+      "url": "https://github.com/anomalyco/blood"
+    },
+    {
+      "name": "petergpt/cpp-3d-styles",
+      "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
+      "description_cn": "",
+      "language": "C++",
+      "stars": 2126,
+      "url": "https://github.com/petergpt/cpp-3d-styles"
+    },
+    {
+      "name": "lostfnm/hotd0g",
+      "description": "",
+      "description_cn": "",
+      "language": "Objective-C",
+      "stars": 2104,
+      "url": "https://github.com/lostfnm/hotd0g"
+    },
+    {
+      "name": "anomalyco/tear",
+      "description": "Deterministic simulation and model-based testing. Verify your code.",
+      "description_cn": "",
+      "language": "TypeScript",
+      "stars": 1970,
+      "url": "https://github.com/anomalyco/tear"
+    },
+    {
+      "name": "future-agi/omega",
+      "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+      "description_cn": "",
+      "language": "TypeScript",
+      "stars": 1519,
+      "url": "https://github.com/future-agi/omega"
+    }
+  ]
+}
