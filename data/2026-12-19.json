@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-19",
+  "projects": [
+    {
+      "name": "walidboulanouar/freefall",
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "description_cn": "",
+      "language": "Python",
+      "stars": 31070,
+      "url": "https://github.com/walidboulanouar/freefall"
+    },
+    {
+      "name": "anthropics/rattle",
+      "description": "",
+      "description_cn": "",
+      "language": "Rust",
+      "stars": 10712,
+      "url": "https://github.com/anthropics/rattle"
+    },
+    {
+      "name": "saadkamal/opensky",
+      "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+      "description_cn": "",
+      "language": "JavaScript",
+      "stars": 5749,
+      "url": "https://github.com/saadkamal/opensky"
+    },
+    {
+      "name": "lymvista/DeskDive",
+      "description": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+      "description_cn": "",
+      "language": "Rust",
+      "stars": 3427,
+      "url": "https://github.com/lymvista/DeskDive"
+    },
+    {
+      "name": "jonathanmuller/NoModem",
+      "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+      "description_cn": "",
+      "language": "C",
+      "stars": 2750,
+      "url": "https://github.com/jonathanmuller/NoModem"
+    },
+    {
+      "name": "anomalyco/blood",
+      "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+      "description_cn": "",
+      "language": "",
+      "stars": 2497,
+      "url": "https://github.com/anomalyco/blood"
+    },
+    {
+      "name": "azakhary/humanoit",
+      "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+      "description_cn": "",
+      "language": "JavaScript",
+      "stars": 2436,
+      "url": "https://github.com/azakhary/humanoit"
+    },
+    {
+      "name": "SirilLM/siri-llm",
+      "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+      "description_cn": "",
+      "language": "JavaScript",
+      "stars": 2072,
+      "url": "https://github.com/SirilLM/siri-llm"
+    },
+    {
+      "name": "nexu-io/opentv",
+      "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
+      "description_cn": "",
+      "language": "TypeScript",
+      "stars": 1492,
+      "url": "https://github.com/nexu-io/opentv"
+    },
+    {
+      "name": "huami1314/Facet",
+      "description": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
+      "description_cn": "",
+      "language": "Swift",
+      "stars": 1336,
+      "url": "https://github.com/huami1314/Facet"
+    }
+  ]
+}
