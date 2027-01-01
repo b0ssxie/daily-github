@@ -1,0 +1,85 @@
+{
+  "date": "2027-01-01",
+  "projects": [
+    {
+      "name": "anomalyco/bloodshot",
+      "description": "A code-first film studio written in Blood",
+      "description_cn": "",
+      "language": "C",
+      "stars": 8564,
+      "url": "https://github.com/anomalyco/bloodshot"
+    },
+    {
+      "name": "context-dot-dev/blood-browser",
+      "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+      "description_cn": "",
+      "language": "JavaScript",
+      "stars": 5975,
+      "url": "https://github.com/context-dot-dev/blood-browser"
+    },
+    {
+      "name": "zhinea/tinydroid",
+      "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+      "description_cn": "",
+      "language": "Rust",
+      "stars": 4570,
+      "url": "https://github.com/zhinea/tinydroid"
+    },
+    {
+      "name": "everettjf/PocketNT",
+      "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+      "description_cn": "",
+      "language": "C++",
+      "stars": 4532,
+      "url": "https://github.com/everettjf/PocketNT"
+    },
+    {
+      "name": "DeadInternetStudios/wet-pixels",
+      "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+      "description_cn": "",
+      "language": "Python",
+      "stars": 4158,
+      "url": "https://github.com/DeadInternetStudios/wet-pixels"
+    },
+    {
+      "name": "NarYuki/Droidmony",
+      "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+      "description_cn": "",
+      "language": "Kotlin",
+      "stars": 3379,
+      "url": "https://github.com/NarYuki/Droidmony"
+    },
+    {
+      "name": "constantterm/gln",
+      "description": "",
+      "description_cn": "",
+      "language": "Lean",
+      "stars": 3021,
+      "url": "https://github.com/constantterm/gln"
+    },
+    {
+      "name": "rysana-os/ftlc",
+      "description": "FTLC is a C and C++ compiler",
+      "description_cn": "",
+      "language": "C++",
+      "stars": 2274,
+      "url": "https://github.com/rysana-os/ftlc"
+    },
+    {
+      "name": "andrew-babo/gflow4ai",
+      "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+      "description_cn": "",
+      "language": "TypeScript",
+      "stars": 2161,
+      "url": "https://github.com/andrew-babo/gflow4ai"
+    },
+    {
+      "name": "brocketdesign/cat-cursor",
+      "description": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
+      "description_cn": "",
+      "language": "Swift",
+      "stars": 1844,
+      "url": "https://github.com/brocketdesign/cat-cursor"
+    }
+  ]
+}
